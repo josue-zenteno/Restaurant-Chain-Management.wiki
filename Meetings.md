@@ -1,5 +1,8 @@
-# Act 1 (26/10/2000): 
+# Act 1 (26/10/2020): 
 Initial meeting for a first comprehension of the proyect and a first point of view.
 
-# Act 2 (30/10/2000): 
+# Act 2 (30/10/2020): 
 Realization of first textual analysis for getting actors and use cases, asignation of funcionalities to iterations and finally, creation of time estimations and calendary.
+
+# Act 3 (09/11/2020):
+Finalization of the iteration 0 (planning), creation of the issues where we split the tasks between the members of the team.
