@@ -2,8 +2,6 @@ The first step of every project is having a good planning. We looked for every m
 
 After having a good look at the project and a few meetings, we have decided that a proper estimation of the hours that are going to be spent in the RADIT of each use case is going to be:
 
-![](https://drive.google.com/file/d/1mfSWfra5NmbPfn-zAwoXUZXR401vNN0L/view?usp=sharing)
-
 The iteration assignment for each use case, based in the priority, is:
 it1 - Table booking
 it2 - Control of ingredients
@@ -14,3 +12,5 @@ As control of ingredients and making orders both have the same priority, we have
 Having in account the hours estimated for each use case and our availability, we have set the deadlines for each iteration in this way:
 
 ![](https://cdn.discordapp.com/attachments/770406416309157948/775472008040677396/Sin_titulo.png)
+
+![](https://drive.google.com/file/d/1mfSWfra5NmbPfn-zAwoXUZXR401vNN0L/view?usp=sharing)
