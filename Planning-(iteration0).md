@@ -1,6 +1,6 @@
-The first step of every project is having a good planning. We looked for every main functional requirement and we decided to group statistics production and making orders in the same use case - making orders.
+The first step of every project is having a good planning.
 
-After having a good look at the project and a few meetings, we have decided that a proper estimation of the hours that are going to be spent in the RADIT of each use case is going to be:
+After having a good look at the project and a few meetings, we looked for every main functional requirement and we decided to group statistics production and making orders in the same use case - making orders. We have decided that a proper estimation of the hours that are going to be spent in the RADIT of each use case is going to be:
 
 ![](https://cdn.discordapp.com/attachments/770406416309157948/776118222742618192/tablaEstimaciones.png)
 
