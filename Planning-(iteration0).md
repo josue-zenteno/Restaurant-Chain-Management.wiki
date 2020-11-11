@@ -2,7 +2,7 @@ The first step of every project is having a good planning. We looked for every m
 
 After having a good look at the project and a few meetings, we have decided that a proper estimation of the hours that are going to be spent in the RADIT of each use case is going to be:
 
-![](https://cdn.discordapp.com/attachments/770406416309157948/776114202032078868/tablaEstimaciones.png)
+![](https://cdn.discordapp.com/attachments/770406416309157948/776118222742618192/tablaEstimaciones.png)
 
 The iteration assignment for each use case, based in the priority, is:
 it1 - Table booking
