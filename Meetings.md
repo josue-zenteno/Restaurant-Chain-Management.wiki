@@ -6,3 +6,6 @@ Realization of first textual analysis for getting actors and use cases, asignati
 
 # Act 3 (09/11/2020):
 Finalization of the iteration 0 (planning), creation of the issues where we split the tasks between the members of the team.
+
+# Act 4 (14/11/2020):
+Control meeting between requirement/analysis phase and design/implementation explaining decision taking and talking about ideas in the iteration 1.
