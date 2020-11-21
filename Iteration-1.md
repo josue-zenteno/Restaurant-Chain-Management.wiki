@@ -8,9 +8,18 @@ The main functionalities that we propose are:
 * **Cancel booking**: If the customer is delayed for at least 20 min, he will lose his booking
 * **Store transictions**: Functional requirement that states that we have to store all the information relative to a Booking.
 * **Time for state table**: Meassure the time a table in on a different state.
+
 # Analisis decision
+In this iteration we are focused only in a small part of the general use case diagram. In a more concrete way we are talking about the 'Book table' use case, so at this point we can specify with more detail how the use case works.
+First of all we can easily recognise the Actors that are realted with this use case, which are: Room Head, MYSQLDataBase and only one specific role of waiter. We have recognised these roles as they are the ones mainly related with the work flow that exists in a common sceneario of the use case. 
+Room head can change the state of a table from free to booked, as he is in charge of attending calls to books tables.
+The Table waiter is in charge of update the states of a tables as the clients make orders and pay, so for that reason he can update the state of a table and store all this transactions as stated in the Statement.
+
 ![Use Case Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778222997382889492/unknown.png)
 
+Here by using the static analysis class diagram we can especify which are the elements that take part in our system.
 ![Static Analyisis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223129683034142/unknown.png)
 
+And finally with the dynamic analysis class diagram we can show in a better way how the system works when we talk abotu booking a table. Something that we want to clarify is the fact that a waiter can change the state of a table several times, and that is not clearly shown in the diagram.
+ 
 ![Dynamic Analysis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223303533133874/unknown.png)
