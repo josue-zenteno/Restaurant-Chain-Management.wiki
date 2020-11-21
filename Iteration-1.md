@@ -20,6 +20,6 @@ The Table waiter is in charge of update the states of a tables as the clients ma
 Here by using the static analysis class diagram we can especify which are the elements that take part in our system.
 ![Static Analyisis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223129683034142/unknown.png)
 
-And finally with the dynamic analysis class diagram we can show in a better way how the system works when we talk abotu booking a table. Something that we want to clarify is the fact that a waiter can change the state of a table several times, and that is not clearly shown in the diagram.
+And finally with the dynamic analysis class diagram we can show in a better way how the system works when we talk about booking a table. Something that we want to clarify is the fact that a waiter can change the state of a table several times, and that is not clearly shown in the diagram.
  
 ![Dynamic Analysis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223303533133874/unknown.png)
