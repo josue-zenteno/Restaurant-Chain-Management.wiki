@@ -23,3 +23,16 @@ Here by using the static analysis class diagram we can especify which are the el
 And finally with the dynamic analysis class diagram we can show in a better way how the system works when we talk about booking a table. Something that we want to clarify is the fact that a waiter can change the state of a table several times, and that is not clearly shown in the diagram.
  
 ![Dynamic Analysis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223303533133874/unknown.png)
+
+# Design
+We had troubles with the understanding of the project, so this heavily affected the design part and caused a big delay in the initial calendary that we had proposed. We made an state machine and a class diagram for the design.
+State machine diagram:
+
+_INSERT STATE MACHINE DIAGRAM_
+
+Class diagram:
+
+_INSERT CLASS DIAGRAM_
+
+# Implementation 
+We decided that we were going to simulate the timeStamps on the transactions, everything else works as is intended.
