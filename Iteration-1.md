@@ -15,14 +15,14 @@ First of all we can easily recognise the Actors that are realted with this use c
 Room head can change the state of a table from free to booked, as he is in charge of attending calls to books tables.
 The Table waiter is in charge of update the states of a tables as the clients make orders and pay, so for that reason he can update the state of a table and store all this transactions as stated in the Statement.
 
-![Use Case Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778222997382889492/unknown.png)
+![Use Case Diagram for Iteration 1](https://media.discordapp.net/attachments/770406416309157948/782926564076945429/unknown.png)
 
 Here by using the static analysis class diagram we can especify which are the elements that take part in our system.
 ![Static Analyisis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223129683034142/unknown.png)
 
 And finally with the dynamic analysis class diagram we can show in a better way how the system works when we talk about booking a table. Something that we want to clarify is the fact that a waiter can change the state of a table several times, and that is not clearly shown in the diagram.
  
-![Dynamic Analysis Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/778223303533133874/unknown.png)
+![Dynamic Analysis Class Diagram for Iteration 1](https://media.discordapp.net/attachments/770406416309157948/782926975005753394/unknown.png)
 
 # Design
 We had troubles with the understanding of the project, so this heavily affected the design part and caused a big delay in the initial calendary that we had proposed. We made an state machine and a class diagram for the design.
