@@ -32,11 +32,15 @@ TODO LUIS SANTIYÁN & JUAN TOMAS ARAQUE & ANGEL GARCÍA
 ![State Machine Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832816107618384/unknown.png)
 Class diagram:
 
-TODO LUIS SANTIYÁN & JUAN TOMAS ARAQUE & ANGEL GARCÍA
 ![Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832743868596264/unknown.pngg?width=1443&height=610)
 
 # Implementation 
-The implementation of the iteration 1 is mainly focused on the booking of tables by the Room Head and the storage of the different times when a table changes state in a remote MySQL database. As this stage is the basis of the following implementation phases, our goal has been to facilitate all future work by the creation and use of design patterns, by using Manager classes, the implementation of the DAO Pattern and the use of the Singleton Pattern in order to establish connection with the MySQL database.
+The implementation of the iteration 1 is mainly focused on the booking of tables by the Room Head and the storage of the different times when a table changes state in a remote MySQL database. As this stage is the basis of the following implementation phases, our goal has been to facilitate all future work by developing good Software Engineering techniques as integration of design patterns, by using Manager classes, the implementation of the DAO Pattern and the use of the Singleton Pattern in order to establish connection with the MySQL database, also the Maven structure with all his modules has been created.
 
-Also, we have decided to use a console-based gui to avoid unnecessary delay between iterations as it is much simpler in this way and the project does not require a difficult-to-understand-based GUI.
-We decided that we were going to simulate the timeStamps on the transactions, everything else works as is intended.
+Decisions adopted:
+We have decided to use a console-based gui to avoid unnecessary delay between iterations as it is much simpler and the project does not require a difficult-to-understand-based GUI.
+The time of every Transaction will be simulated by using a random integer generator, every state will be changed by his respective employee, and will have a maximum and minimum time so that everything works as intended.
+
+# Testing
+Due to our limited knowledge in this phase, we have decided to postpone it and will be carried out when we consider convenient in relation to the project workload.
+
