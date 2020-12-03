@@ -28,7 +28,6 @@ And finally with the dynamic analysis class diagram we can show in a better way 
 We had troubles with the understanding of the project, so this heavily affected the design part and caused a big delay in the initial calendary that we had proposed. We made an state machine and a class diagram for the design.
 State machine diagram:
 
-TODO LUIS SANTIYÁN & JUAN TOMAS ARAQUE & ANGEL GARCÍA
 ![State Machine Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832816107618384/unknown.png)
 Class diagram:
 
