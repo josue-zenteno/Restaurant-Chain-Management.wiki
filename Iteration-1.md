@@ -29,12 +29,14 @@ We had troubles with the understanding of the project, so this heavily affected 
 State machine diagram:
 
 TODO LUIS SANTIYÁN & JUAN TOMAS ARAQUE & ANGEL GARCÍA
-_INSERT STATE MACHINE DIAGRAM_
-
+![State Machine Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832816107618384/unknown.png)
 Class diagram:
 
 TODO LUIS SANTIYÁN & JUAN TOMAS ARAQUE & ANGEL GARCÍA
-_INSERT CLASS DIAGRAM_
+![Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832743868596264/unknown.pngg?width=1443&height=610)
 
 # Implementation 
+The implementation of the iteration 1 is mainly focused on the booking of tables by the Room Head and the storage of the different times when a table changes state in a remote MySQL database. As this stage is the basis of the following implementation phases, our goal has been to facilitate all future work by the creation and use of design patterns, by using Manager classes, the implementation of the DAO Pattern and the use of the Singleton Pattern in order to establish connection with the MySQL database.
+
+Also, we have decided to use a console-based gui to avoid unnecessary delay between iterations as it is much simpler in this way and the project does not require a difficult-to-understand-based GUI.
 We decided that we were going to simulate the timeStamps on the transactions, everything else works as is intended.
