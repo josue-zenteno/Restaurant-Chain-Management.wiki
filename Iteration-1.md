@@ -32,7 +32,7 @@ TODO LUIS SANTIYÁN & JUAN TOMAS ARAQUE & ANGEL GARCÍA
 ![State Machine Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832816107618384/unknown.png)
 Class diagram:
 
-![Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832743868596264/unknown.pngg?width=1443&height=610)
+![Class Diagram for Iteration 1](https://cdn.discordapp.com/attachments/770406416309157948/780832743868596264/unknown.png)
 
 # Implementation 
 The implementation of the iteration 1 is mainly focused on the booking of tables by the Room Head and the storage of the different times when a table changes state in a remote MySQL database. As this stage is the basis of the following implementation phases, our goal has been to facilitate all future work by developing good Software Engineering techniques as integration of design patterns, by using Manager classes, the implementation of the DAO Pattern and the use of the Singleton Pattern in order to establish connection with the MySQL database, also the Maven structure with all his modules has been created.
