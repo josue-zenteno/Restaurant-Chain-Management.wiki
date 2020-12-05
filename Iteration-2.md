@@ -1,5 +1,6 @@
 # Requirements decision
-TODO LUIS SANTIYÁN & CARLOS BERNALTE
+
+![Use Case Diagram](https://cdn.discordapp.com/attachments/770406416309157948/784804167813824532/unknown.png)
 
 # Analisis decision
 TODO LUIS SANTIYÁN & CARLOS BERNALTE
