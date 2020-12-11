@@ -14,7 +14,11 @@ The main functionalities that we propose are:
 
 
 # Analisis decision
+As we said before, in this iteration we introduced new actors to the diagram such as the cook and the different types of waiters there are. In this scenario we wanted to focus on how a waiter will work on the evolution of the states of a table and how the cook will communicate to the waiter that his order is ready. 
+The waiter will be able to take orders, interact with the system to update the status of the table he is serving and once the service is finished, generate statistics.
 ![Use Case Diagram](https://cdn.discordapp.com/attachments/770406416309157948/784804167813824532/unknown.png)
+
+With this dynamic analysis diagram we can see the process that takes place when the waiter takes an order.
 ![Dynamic Analysis Interaction Diagram](https://cdn.discordapp.com/attachments/770406416309157948/784898589494738944/unknown.png)
 
 # Design
