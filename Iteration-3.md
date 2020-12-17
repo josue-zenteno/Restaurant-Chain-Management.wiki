@@ -3,7 +3,7 @@ JUAN TOMÁS ARAQUE & ANGEL GARCIA
 # Analysis
 JUAN TOMÁS ARAQUE & ANGEL GARCIA
 # Design
-CARLOS BERNALTE & LUIS SANTIYÁN
+![Class Diagram It3](https://cdn.discordapp.com/attachments/770406416309157948/789171916787286036/unknown.png)
 # Implementation
 CARLOS BERNALTE & LUIS SANTIYÁN
 # Testing
