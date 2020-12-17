@@ -26,3 +26,6 @@ TODO JOSUE ZENTENO & SERGIO SILVESTRE
 
 # Implementation 
 TODO JOSUE ZENTENO & SERGIO SILVESTRE
+
+# Testing
+Due to the limitation of knowledge we had to postpone this phase as well as in the first iteration so we will do this as soon as possible depending on the workload during the course.
