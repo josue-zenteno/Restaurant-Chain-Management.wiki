@@ -1,4 +1,4 @@
-# Requirements decision
+# Requirements
 For iteration 1, the first use of case we are going to implement, we were looking to minimize the minimum of changes in the future with respect to the integration of the remaining use cases and its complexity.
 At first we were thinking of distinguishing between room head and waiter, but to simplify the problem we will only use a single actor(user) that will interact with the application.
 
@@ -9,7 +9,7 @@ The main functionalities that we propose are:
 * **Store transictions**: Functional requirement that states that we have to store all the information relative to a Booking.
 * **Time for state table**: Meassure the time a table in on a different state.
 
-# Analisis decision
+# Analysis
 In this iteration we are focused only in a small part of the general use case diagram. In a more concrete way we are talking about the 'Book table' use case, so at this point we can specify with more detail how the use case works.
 First of all we can easily recognise the Actors that are realted with this use case, which are: Room Head, MYSQLDataBase and only one specific role of waiter. We have recognised these roles as they are the ones mainly related with the work flow that exists in a common sceneario of the use case. 
 Room head can change the state of a table from free to booked, as he is in charge of attending calls to books tables.
