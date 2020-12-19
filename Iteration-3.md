@@ -17,6 +17,14 @@ The next diagram explains the internal process of updating the database everytim
 
 
 # Design
+At this phase we have added and modified some methods in order to make easy the implementation of this use case, also some dependencies between classes. For this iteration was not needed to create anymore classes.
+
+For class "Cooker" we added method **prepareMeal()** and also now it have dependencies with classes **Dish** & **IngredientDAO**.
+From **IngredientDAO** we added 3 methods to manage the ingredients from the Database. 
+* readAllIngredientsName()
+* removeIngredients()
+* updateIngredients()
+
 ![Class Diagram It3](https://cdn.discordapp.com/attachments/770406416309157948/789171916787286036/unknown.png)
 # Implementation
 CARLOS BERNALTE & LUIS SANTIYÁN
