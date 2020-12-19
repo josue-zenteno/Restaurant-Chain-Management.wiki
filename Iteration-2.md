@@ -22,10 +22,35 @@ With this dynamic analysis diagram we can see the process that takes place when 
 ![Dynamic Analysis Interaction Diagram](https://cdn.discordapp.com/attachments/770406416309157948/784898589494738944/unknown.png)
 
 # Design
-TODO JOSUE ZENTENO & SERGIO SILVESTRE
+For this phase we have decided to modify some things of the previous iteration as it was absolutely neccessary to achive the desired results. Therefore we have decided to create some new classes according to the new analysis decisions that were taken in the previous iteration. 
+
+Main Menu, Room Head and Broker Classes has no suffered changes in this iteration and for that reasons it is the same of the previous one because they were not relevant at this point.
+
+Manager Employee, Waiter, Table Waiter, Table, Transaction, TableDAO and TransactionDAO has now some new methods relevant with the corresponding tasks that our new Table Waiter has to deal with.
+
+There are also some new classes that have been added to the system as they are neccessary to accomplish with the new features that the system has to provide. This classes are: Coocker, Dish, DishDAO and IngredientDAO.
+
+Finally the Table Manager class have been deleted as it was considered not neccesary anymore.
+
+![Design Classes Diagram](https://media.discordapp.net/attachments/770406416309157948/789816623467986964/unknown.png)
 
 # Implementation 
-TODO JOSUE ZENTENO & SERGIO SILVESTRE
+At this point the classes that had been no modified at the point of view of the design, in this phase those classes have changed a little bit by adding some new method invokation, neccessary for the proper working of the system.
+
+For the classes that has now some new features this ones had been implemented trying to keep teh code as reusable as possible and, at the same time, as easy to read as possible as well. 
+
+For the new classes they have been created and implemented its methods following the same principles that we have stated earlier.
+
+And obviously for the deleted classes these have been deleted of the project.
+
+We have also to comment some details about the implementaion of some parts of teh code as they are more relevant in the way of working of the system, this considerations had been taken to simplify the interaction with the system. 
+
+For example at the time of making an order for our system it is only possible to order one and only one dish at a time, as it was easier to control that the proccess of making an order is correct.
+Something else neccessary to be mentioned now is that the number of ingredients that a dish can have had been set to 5, again, to make easier the process of controlling if the ingredients are available or not and return failure in case of there is a lack of ingredients to prepare the dish. 
+
+And finally the orders are not saved anywhere for that reason in future iterations this ones will be generated randomly.
+
+By making this assumptions we can accomplish the desired behavior of the system in an easier way.
 
 # Testing
 Due to the limitation of knowledge we had to postpone this phase as well as in the first iteration so we will do this as soon as possible depending on the workload during the course.
