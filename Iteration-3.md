@@ -32,3 +32,57 @@ CARLOS BERNALTE & LUIS SANTIYÁN
 In this iteration we will develop the correponding testing phase for this iteration and for the first two iterations that were delayed due to the lack of knowledge about testing a system.
 
 So for this iteration the following considerations had been taken:
+
+As many of the methods have been tested for the previous iterations, now our job is to find out if the new methods that invoke those tested methods works as intended. Therefore in a concrete way this is what had happened during the testing phase of this iteration:
+
+For the first method:
+                   IngredientDAO  ->  readAllNames():void 
+
+As the method used inside of it is Broker.leer(), which was previously tested, now as the method is void we do not have to test anything. It is supposed that everything works properly.
+
+For the second one: 
+                   IngredientDAO  ->  updateIngredients(ingredients:String[], quantity:int[]):void
+
+As the method used inside of it is Broker.cambiar(), which was previously tested, now as the method is void we do not have to test anything. It is supposed that everything works properly.
+
+For the third one:
+                   IngredientDAO  ->  removeIngredients(ingredients:String[]):void
+
+As the methods used inside of it are Borker.leer() and Broker.cambiar(), which were previously tested, now as the method is void we do not have to test anything. It is supposed that everything works properly.
+
+For the fourth one:
+                   DishDAO  ->  getDishes(): Dish []
+
+As the methods used inside of it are Borker.leer() and Dish.setIngredients(), which were previously tested, now our task is to check that the method getDishes() returns what is supossed to return, this means, an Array of the correct size and the correct data type.
+
+For the fifth one:
+                   Dish  ->  getDishes(): Dish []
+
+As this method just invokes the previous one it owuld not be neccessary to test it but as we wanted to achive more percentage of coverage we decided to test it in the same way than the previous method.
+
+For the sixth one:
+                   TableWaiter  ->  makeOrder(): Dish
+
+As the following methods have been already tested our task is the same, check if this method returns what is supossed to return, a Dish object, but not just that, this Dish has to be part of the menu. 
+Already Tested methods: TableWaiter.getAskingTables(), TableWaiter.getAvailableIng(), TableWaiter.askForTable(), TableWaiter.askForDish(), TableWaiter.tryToMakeAnOrder(), TableWaiter.advanceState().
+
+For the seventh one:
+                   Cooker  ->  makeForeCast():void
+
+As the following methods have been already tested and as this method has a void modifier, we do not have to test anything as we do not espect anything but the correct behavior of the previously mentioned methods.
+Already tested methods: Dish.getDishes(), ingredientDAO.readAllIngredientsNames(), ingredientDAO.getIngredientsList(), Dish.getIngredients(), ingredientDAO.updateIngredients().
+
+For the eighth one:
+                   Coocker  ->  prepareMeal():int
+
+As the following methods have been already tested we do not have to check them again, therefore we only have to check that the method works as intended, this means, returning 0 when it has succedeed and -1 when it has failed.
+Already tested methods: TableWaiter.getWaitingForFoodTables(), TableWaiter.AskForTable(), ingredientDAO.removeIngredients(), TableWaiter.advanceState().
+
+For the nineth one:
+                   ManagerEmployee  ->  prepareMeal():int
+
+As the method is a simple invokation of the previously tested method it is already tested.
+
+
+
+
