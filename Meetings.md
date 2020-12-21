@@ -12,3 +12,6 @@ Control meeting between requirement/analysis phase and design/implementation exp
 
 # Act 5 (18/12/2020):
 Control meeting and thinking about the conclusions obtained during the project 
+
+# Act 6 (21/12/2020):
+Meeting for revision on last implementation and having a speech about last details of Junit version used in testing
