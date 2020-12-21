@@ -83,6 +83,8 @@ For the nineth one:
 
 As the method is a simple invokation of the previously tested method it is already tested.
 
+As a conclusion of the Testing, 2 Errors have been found, both are the same one as the code of these two methods is exactly the same. These two methods are: Cooker.prepareMeal(), TableWaiter.makeOrder().
 
+We have found that whenever the database does not have tables in the states that these two methods needs to work, they get both stucked in an infinite loop asking to select a table in an empty list, making it impossible to select a correct option.
 
 
