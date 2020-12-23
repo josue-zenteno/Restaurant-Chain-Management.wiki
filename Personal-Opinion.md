@@ -9,6 +9,12 @@ I rate the idea of the practise with a 8/10.
 I rate the real development of the project with a 3/10.
 
 # Sergio Silvestre Pavón
+I hate a bit this project. It has good points as how to work as a team or the methodology that is use. I consider that I learn very usefull thing, but I don't finish with a feeling of satisfaction (suffering till the last day xd).
+
+The bad parts, in my opinion, are the ambiguity in some points that leads in troubles between iterations and specially with the implementation and the lack of explanation and practice of Maven.
+
+Maybe with more time or if we have the concepts more clear from the beginning, the development of the project will be better. The idea is great, but the excution not. So in overall the mark for me is 4/10.
+
 # Carlos Bernalte García-Junco
 The truth is that this project was very well planned to be developed and he believed he was clear about the concepts to be applied. It is a good way for us to have an idea of ​​how to work for the future in a company. I am satisfied with my work and that of my colleagues but not with the results obtained. Perhaps because we have been very overwhelmed with the testing and configuration part of the project.
 
