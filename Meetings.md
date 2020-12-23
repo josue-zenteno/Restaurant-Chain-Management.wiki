@@ -18,3 +18,12 @@ Meeting for revision on last implementation and having a speech about last detai
 
 # Act 7 (22/12/2020):
 Emergency meeting for speaking about problems with the project structure. Final decision was continue working normally.
+
+# Act 8 (23/12/2020) Morning:
+Meeting for completing the testing phase of every iteration, in order to generate the corresponding testing report.
+
+# Act 9 (23/12/2020) Evening:
+Meeting for doing the maintenance report.
+
+# Act 10 (23/12/2020) Night:
+Celebrating the end of the project.
