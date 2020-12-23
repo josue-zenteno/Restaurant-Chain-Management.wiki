@@ -16,5 +16,5 @@ Control meeting and thinking about the conclusions obtained during the project.
 # Act 6 (21/12/2020):
 Meeting for revision on last implementation and having a speech about last details of Junit version used in testing.
 
-# Act 7 (212/12/2020):
+# Act 7 (22/12/2020):
 Emergency meeting for speaking about problems with the project structure. Final decision was continue working normally.
