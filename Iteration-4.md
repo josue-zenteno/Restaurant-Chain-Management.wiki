@@ -15,7 +15,7 @@ We have to implement the asking for bill phase and the paying phase, correspondi
 
 ![Class Diagram](https://media.discordapp.net/attachments/770406416309157948/791347867741847562/unknown.png?width=1200&height=373)
 # Implementation
-TODO JUAN TOMAS ARAQUE & ANGEL GARCIA
+In this implementation stage the workload has been small compared to same phases carried out in other iterations. Our work has been mainly focused in developing the methods getBillTables() and getPayingTables(), both from the class Table, also, we have implemented the necessary methods from the other classes in order to stablish communication between packages in a correct way.
 # Testing
 * For the first method: TableWaiter -> getPayingTables():Vector<Integer>
 > For this test is supposed to recieve a vector of tableID for checking which tables are waiting for paying, so we see if the received vector is greater than 0 (that means it returns somthing at least).
