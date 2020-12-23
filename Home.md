@@ -9,4 +9,4 @@ Welcome to the group A1_1 of software engineering II wiki. We are students from 
 
 In this wiki there will be information about the meetings and all the iterations of the project.
 
-![](https://discord.com/channels/@me/770406416309157948/791366811081113600)
+![ASD](https://discord.com/channels/@me/770406416309157948/791366811081113600)
