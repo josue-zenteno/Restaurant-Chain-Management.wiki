@@ -10,6 +10,11 @@ I rate the real development of the project with a 3/10.
 
 # Sergio Silvestre Pavón
 # Carlos Bernalte García-Junco
+The truth is that this project was very well planned to be developed and he believed he was clear about the concepts to be applied. It is a good way for us to have an idea of ​​how to work for the future in a company. I am satisfied with my work and that of my colleagues but not with the results obtained. Perhaps because we have been very overwhelmed with the testing and configuration part of the project.
+
+I think we have spent a lot of time on other things and we have not focused on what the project really asked of us.
+
+Even so, I give a 6/10 to this project but for the reasons already mentioned.
 # Luis Santiyán García
 I'm going to be honest here, I don't like this project at all. The idea of the working methodology is fine and in my opinion fulfills the objetive of this subject, but this project proposed is a mess of implementing, and a bit ambiguous in some parts of the description of it. Probably the project proposed on other years would have been better, but since I had not work in them I could not tell. My overall mark is 3/10
 
