@@ -9,5 +9,5 @@ The project description being that free makes it quite ambiguous. The workload i
 
 The working metodology is really usefull for the future and the company enviroment is also helpfull.
 
-Overall I would rate 7/10, nice and helpfull teacher too!
+Overall I would rate 6/10, nice and helpfull teacher too!
 # Juan Tomás Araque Martínez
