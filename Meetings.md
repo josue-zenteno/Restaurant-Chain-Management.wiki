@@ -11,7 +11,10 @@ Finalization of the iteration 0 (planning), creation of the issues where we spli
 Control meeting between requirement/analysis phase and design/implementation explaining decision taking and talking about ideas in the iteration 1.
 
 # Act 5 (18/12/2020):
-Control meeting and thinking about the conclusions obtained during the project 
+Control meeting and thinking about the conclusions obtained during the project.
 
 # Act 6 (21/12/2020):
-Meeting for revision on last implementation and having a speech about last details of Junit version used in testing
+Meeting for revision on last implementation and having a speech about last details of Junit version used in testing.
+
+# Act 7 (212/12/2020):
+Emergency meeting for speaking about problems with the project structure. Final decision was continue working normally.
