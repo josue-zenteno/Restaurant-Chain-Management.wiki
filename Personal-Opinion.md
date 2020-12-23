@@ -25,11 +25,12 @@ Even so, I give a 6/10 to this project but for the reasons already mentioned.
 I'm going to be honest here, I don't like this project at all. The idea of the working methodology is fine and in my opinion fulfills the objetive of this subject, but this project proposed is a mess of implementing, and a bit ambiguous in some parts of the description of it. Probably the project proposed on other years would have been better, but since I had not work in them I could not tell. My overall mark is 3/10.
 
 # Angel García Collado
-The project description being that free makes it quite ambiguous. The workload is a bit higher due to compatibility with others subject. I would also enjoy more explanation or practice with maven and testing, since is the first time we do both of them.
+The project description being that free makes it quite ambiguous. The workload is a bit higher due to compatibility with others subject. I would also enjoy more explanation or practice with maven and testing, since is the first time we do both of them. The management part is also quite hard to understand and work with, since I think we did not have much information about how to do it.
 
-The working metodology is really usefull for the future and the company enviroment is also helpfull.
+The working metodology is really usefull for the future and the company enviroment is also helpfull. The project idea is also good but the real implementation and development its quite disgusting. Teacher is helpfull and really nice.
 
-Overall I would rate 6/10, nice and helpfull teacher too!
+Overall I would rate 4/10.
+
 # Juan Tomás Araque Martínez
 In my personal opinion this has been a challenging project, there are a lot of thinks to learn and to practice even before starting the github project like setting all the working environment, maven, junit, git, different dependencies, mysql, A LOT. This means enormous adaptability at an individual level and requires your respective work beforehand. This being said, I have enjoyed the proposed methodology, following the RADIT stages and talking with partners as a team, I am proud that this is being taught in the subject as main goal.
 
