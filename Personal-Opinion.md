@@ -16,7 +16,7 @@ I think we have spent a lot of time on other things and we have not focused on w
 
 Even so, I give a 6/10 to this project but for the reasons already mentioned.
 # Luis Santiyán García
-I'm going to be honest here, I don't like this project at all. The idea of the working methodology is fine and in my opinion fulfills the objetive of this subject, but this project proposed is a mess of implementing, and a bit ambiguous in some parts of the description of it. Probably the project proposed on other years would have been better, but since I had not work in them I could not tell. My overall mark is 3/10
+I'm going to be honest here, I don't like this project at all. The idea of the working methodology is fine and in my opinion fulfills the objetive of this subject, but this project proposed is a mess of implementing, and a bit ambiguous in some parts of the description of it. Probably the project proposed on other years would have been better, but since I had not work in them I could not tell. My overall mark is 3/10.
 
 # Angel García Collado
 The project description being that free makes it quite ambiguous. The workload is a bit higher due to compatibility with others subject. I would also enjoy more explanation or practice with maven and testing, since is the first time we do both of them.
@@ -25,7 +25,11 @@ The working metodology is really usefull for the future and the company envirome
 
 Overall I would rate 6/10, nice and helpfull teacher too!
 # Juan Tomás Araque Martínez
+In my personal opinion this has been a challenging project, there are a lot of thinks to learn and to practice even before starting the github project like setting all the working environment, maven, junit, git, different dependencies, mysql, A LOT. This means enormous adaptability at an individual level and requires your respective work beforehand. This being said, I have enjoyed the proposed methodology, following the RADIT stages and talking with partners as a team, I am proud that this is being taught in the subject as main goal.
+
+The overall mark would be 5/10. For the following years, more emphasis should be placed on explaining the basics.
 
 
+### Acknowledgments
 Thank you for teaching us, the teachers have been the only thing that saved this subject for us. ¡Hasta la próxima!
 https://www.youtube.com/watch?v=b8PxzPxI8Os
