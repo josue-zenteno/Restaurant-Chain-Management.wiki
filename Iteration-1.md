@@ -41,5 +41,7 @@ We have decided to use a console-based gui to avoid unnecessary delay between it
 The time of every Transaction will be simulated by using a random integer generator, every state will be changed by his respective employee, and will have a maximum and minimum time so that everything works as intended.
 
 # Testing
-Due to our limited knowledge in this phase, we have decided to postpone it and will be carried out when we consider convenient in relation to the project workload.
+Testing on it1 has been made an all methods possible, except in read, update/insert and readAll in classes Transaction and Table, since that methods only call a method from their respective DAO.
+
+Testing insert of TransactionDAO is not possible since insert does not work properly because Transaction is not a class used in it1 and its structure is modified in it2, the table of MySQL is made according to it2 Transaction (has an extra attribute) and the testing made in it1 is only for checking that the insert is supposed to not work.
 
