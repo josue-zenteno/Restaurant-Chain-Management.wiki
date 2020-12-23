@@ -27,7 +27,10 @@ From **IngredientDAO** we added 3 methods to manage the ingredients from the Dat
 
 ![Class Diagram It3](https://cdn.discordapp.com/attachments/770406416309157948/789171916787286036/unknown.png)
 # Implementation
-CARLOS BERNALTE & LUIS SANTIYÁN
+This iteration was quite short implementation wise. The only changes made were doing that the cooker removes ingredient after preparing a meal and allow him to make a forecast. This forecast (makeForecast) consist on getting every dish in the DB menu and then predict how many times each dish is going to be cooked (we put 10 of each dish by default), then it takes the ingredients of each dishes and creates a array with how many of each one there is.
+Finally an array with ingredients and an array with how many are there of each one is sent to update the ingredients table in DB.
+As auxiliar methods we created getDishes() on Dish and DishDAO and removeIngredients() and updateIngredients() on IngredientDAO.
+
 # Testing
 In this iteration we will develop the correponding testing phase for this iteration and for the first two iterations that were delayed due to the lack of knowledge about testing a system.
 
