@@ -11,13 +11,13 @@ TODO JUAN TOMAS ARAQUE & ANGEL GARCIA
 # Implementation
 TODO JUAN TOMAS ARAQUE & ANGEL GARCIA
 # Testing
-For the first method: TableWaiter -> getPayingTables():Vector<Integer>
-For this test is supposed to recieve a vector of tableID for checking which tables are waiting for paying, so we see if the received vector is greater than 0 (that means it returns somthing at least).
-For the second method: TableWaiter -> getBillTablesTest():Vector<Integer>
-For this test we do the same as the previous one.
+* For the first method: TableWaiter -> getPayingTables():Vector<Integer>
+> For this test is supposed to recieve a vector of tableID for checking which tables are waiting for paying, so we see if the received vector is greater than 0 (that means it returns somthing at least).
+* For the second method: TableWaiter -> getBillTablesTest():Vector<Integer>
+> For this test we do the same as the previous one.
 
-For the second method: Table -> getBillTablesTest():Vector<Integer>
-For the second method: Table-> getBillTablesTest():Vector<Integer>
-For these two methods of the class "Table" we will do the same, because in the methods of the class "TableWaiter" they only call the instance of these methods.
+* For the second method: Table -> getBillTablesTest():Vector<Integer>
+* For the second method: Table-> getBillTablesTest():Vector<Integer>
+> For these two methods of the class "Table" we will do the same, because in the methods of the class "TableWaiter" they only call the instance of these methods.
 
 
