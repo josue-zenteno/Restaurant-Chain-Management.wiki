@@ -5,8 +5,8 @@ The part of the project that involves learning about UDP was very useful and eve
 
 As a conclusion the project was so much better in previous years where all the parts that involve configuration wwere not neccessary and the practise was so much oriented into learning about the development methodology...
 
-I rate the idea of the practise with a 8/10
-I rate the real development of the project with a 3/10
+I rate the idea of the practise with a 8/10.
+I rate the real development of the project with a 3/10.
 
 # Sergio Silvestre Pavón
 # Carlos Bernalte García-Junco
