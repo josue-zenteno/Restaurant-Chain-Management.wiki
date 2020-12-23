@@ -54,3 +54,7 @@ By making this assumptions we can accomplish the desired behavior of the system 
 
 # Testing
 Due to the limitation of knowledge we had to postpone this phase as well as in the first iteration so we will do this as soon as possible depending on the workload during the course.
+
+Now that we are able to perform testing we tested all the methods that we could, but once we tried the maven build, Scanner relying methods did not work at all we had to comment that test, later on we decided to use @ignore flag rather than just commenting them. We found some bugs involving a wrong query in the ingredient class, a divide by 0 error and an information lost due to the use of wrong number type on a division.
+
+Thoose bugs will be aborded in maintenance later on. 
