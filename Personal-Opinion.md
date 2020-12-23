@@ -38,5 +38,6 @@ The overall mark would be 5/10. For the following years, more emphasis should be
 
 
 ### Acknowledgments
+As our friend Rafa Nadal would say: _"He aprendido a disfrutar sufriendo"_, that is what we learn about this project.
 Thank you for teaching us, the teachers have been the only thing that saved this subject for us. ¡Hasta la próxima!
 https://www.youtube.com/watch?v=b8PxzPxI8Os
