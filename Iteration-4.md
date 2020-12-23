@@ -7,7 +7,13 @@ For this phase we can conclude that effectively there are as many use cases as r
 
 For this iteration we have decided no to make the other analysis diagrams as they would have been the same as previously done in other iterations and for that reason we thought that it would be unnecessary to draw them. 
 # Design
-TODO JUAN TOMAS ARAQUE & ANGEL GARCIA
+For this page we only had to develop a couple of methods, that use other auxiliary method.
+
+We have to implement the asking for bill phase and the paying phase, corresponding to the states 7 and 8 of the tables. In the diagram below we can see only the methods and classes used in this iteration for easier trazability.
+
+
+
+![Class Diagram](https://media.discordapp.net/attachments/770406416309157948/791347867741847562/unknown.png?width=1200&height=373)
 # Implementation
 TODO JUAN TOMAS ARAQUE & ANGEL GARCIA
 # Testing
