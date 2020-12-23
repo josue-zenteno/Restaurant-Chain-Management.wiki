@@ -16,7 +16,7 @@ If we would have to set an specific order for correcting these bugs we think tha
 to be lead by the level os severity of the errors, correcting as soons as possible the errors with a High priority.
 
 The way that we have decided to follow in order to correct these bugs is by making use of our IDEs and correcting
-them as fast as possible this time writting the code in a mor proper way.
+them as fast as possible this time writting the code in a more proper way.
 
 The responsability of correcting the changes will lay in the people that coded the snippets of code that are causing
 the problems previously mentioned. This means, that if Carlos and Luis coded some code snippet that is a source of
@@ -29,4 +29,4 @@ report generation is that the classes of each module are not corrected implemetn
 previous states of the class. And also we have detected some bugs that are a possible source of errors during the
 execution of the problem.
 
-These errors are commented in every Testing section of every iteraiton page in the wiki.
+These errors are commented in every Testing section of every iteration page in the wiki.
