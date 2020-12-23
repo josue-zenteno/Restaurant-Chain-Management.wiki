@@ -1,3 +1,5 @@
+First things first, we are Engineers AU AU AU
+
 Welcome to the group A1_1 of software engineering II wiki. We are students from "Escuela superior de informática (UCLM)" of Ciudad Real, Castilla-La Mancha, Spain. This group is formed by:
 
 * Luis Santiyán García - Luis.Santiyan@alu.uclm.es
