@@ -1,4 +1,13 @@
 # Josue Carlos Zenteno Yave
+In my personal opinion the idea of the project was pretty good, but it had turned into a very disgusting experience.
+
+The part of the project that involves learning about UDP was very useful and even funny to learn, in fact, I think that I have learned a lot about how to work as a team, organize ourselves and work in a collaborative way. But, there is a huge negative part in the project and it is the part that is related to learning about how to configure all the tools and make them work as intended, using them properly and all the stuff related with that.
+
+As a conclusion the project was so much better in previous years where all the parts that involve configuration wwere not neccessary and the practise was so much oriented into learning about the development methodology...
+
+I rate the idea of the practise with a 8/10
+I rate the real development of the project with a 3/10
+
 # Sergio Silvestre Pavón
 # Carlos Bernalte García-Junco
 # Luis Santiyán García
